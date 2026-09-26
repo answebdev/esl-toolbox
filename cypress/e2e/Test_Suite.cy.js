@@ -43,7 +43,7 @@ describe('Check website for broken links', () => {
       cy.writeFile('cypress/results/Grammar_brokenLinks.txt', summaryMessage);
 
       // Use cy.task to log the results to the terminal
-      if (Cypress.env('CI')) {
+      if (Cypress.expose('CI')) {
         // Log to the terminal if running in CI
         cy.task('logToTerminal', summaryMessage);
         if (brokenLinks.length === 0) {
@@ -117,7 +117,7 @@ describe('Check website for broken links', () => {
       cy.writeFile('cypress/results/Listening_brokenLinks.txt', summaryMessage);
 
       // Use cy.task to log the results to the terminal
-      if (Cypress.env('CI')) {
+      if (Cypress.expose('CI')) {
         // Log to the terminal if running in CI
         cy.task('logToTerminal', summaryMessage);
         if (brokenLinks.length === 0) {
@@ -191,7 +191,7 @@ describe('Check website for broken links', () => {
       cy.writeFile('cypress/results/Reading_brokenLinks.txt', summaryMessage);
 
       // Use cy.task to log the results to the terminal
-      if (Cypress.env('CI')) {
+      if (Cypress.expose('CI')) {
         // Log to the terminal if running in CI
         cy.task('logToTerminal', summaryMessage);
         if (brokenLinks.length === 0) {
@@ -268,7 +268,7 @@ describe('Check website for broken links', () => {
       );
 
       // Use cy.task to log the results to the terminal
-      if (Cypress.env('CI')) {
+      if (Cypress.expose('CI')) {
         // Log to the terminal if running in CI
         cy.task('logToTerminal', summaryMessage);
         if (brokenLinks.length === 0) {
@@ -342,7 +342,7 @@ describe('Check website for broken links', () => {
       cy.writeFile('cypress/results/TestPrep_brokenLinks.txt', summaryMessage);
 
       // Use cy.task to log the results to the terminal
-      if (Cypress.env('CI')) {
+      if (Cypress.expose('CI')) {
         // Log to the terminal if running in CI
         cy.task('logToTerminal', summaryMessage);
         if (brokenLinks.length === 0) {
@@ -419,7 +419,7 @@ describe('Check website for broken links', () => {
       );
 
       // Use cy.task to log the results to the terminal
-      if (Cypress.env('CI')) {
+      if (Cypress.expose('CI')) {
         // Log to the terminal if running in CI
         cy.task('logToTerminal', summaryMessage);
         if (brokenLinks.length === 0) {
@@ -493,7 +493,7 @@ describe('Check website for broken links', () => {
       cy.writeFile('cypress/results/Writing_brokenLinks.txt', summaryMessage);
 
       // Use cy.task to log the results to the terminal
-      if (Cypress.env('CI')) {
+      if (Cypress.expose('CI')) {
         // Log to the terminal if running in CI
         cy.task('logToTerminal', summaryMessage);
         if (brokenLinks.length === 0) {
