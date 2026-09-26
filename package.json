@@ -19,6 +19,6 @@
   },
   "homepage": "https://github.com/answebdev/english-toolbox#readme",
   "devDependencies": {
-    "cypress": "^15.18.1"
+    "cypress": "^16.1.0"
   }
 }
